@@ -1,0 +1,8 @@
+# local data and tooling
+osm.json
+__pycache__/
+node_modules/
+.vscode/
+.idea/
+.claude/
+.DS_Store
